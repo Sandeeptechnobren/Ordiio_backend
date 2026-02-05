@@ -34,5 +34,16 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'stripe'=>[
+        'key'=>env('STRIPE_KEY'),
+        'secret'=>env('STRIPE_SECRET'),
+        'ordiio_secret_key' => env('ORDIIO_STRIPE_SECRET_KEY'),
+    ],
+    'workos' => [
+        'api_key'      => env('WORKOS_API_KEY'),
+        'client_id'    => env('WORKOS_CLIENT_ID'),
+        'redirect_uri' => env('WORKOS_REDIRECT_URI'),
+    ],
+
 
 ];

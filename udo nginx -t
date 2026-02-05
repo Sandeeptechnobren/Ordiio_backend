@@ -1,0 +1,17 @@
+[0;1;32m●[0m php8.3-fpm.service - The PHP 8.3 FastCGI Process Manager
+     Loaded: loaded (]8;;file://ubuntu-s-2vcpu-2gb-90gb-intel-nyc1-01/usr/lib/systemd/system/php8.3-fpm.service/usr/lib/systemd/system/php8.3-fpm.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Wed 2025-11-26 06:52:59 UTC; 3s ago
+ Invocation: b6b127b9380b4dc38ff90ebf28923751
+       Docs: ]8;;man:php-fpm8.3(8)man:php-fpm8.3(8)]8;;
+   Main PID: 3935888 (php-fpm8.3)
+     Status: "[0;1;36mReady to handle connections[0m"
+      Tasks: 3 (limit: 2317)
+     Memory: 11.2M (peak: 12.8M)
+        CPU: 64ms
+     CGroup: /system.slice/php8.3-fpm.service
+             ├─[0;38;5;245m3935888 "php-fpm: master process (/etc/php/8.3/fpm/php-fpm.conf)"[0m
+             ├─[0;38;5;245m3935889 "php-fpm: pool www"[0m
+             └─[0;38;5;245m3935890 "php-fpm: pool www"[0m
+
+Nov 26 06:52:59 ubuntu-s-2vcpu-2gb-90gb-intel-nyc1-01 systemd[1]: Starting php8.3-fpm.service - The PHP 8.3 FastCGI Process Manager...
+Nov 26 06:52:59 ubuntu-s-2vcpu-2gb-90gb-intel-nyc1-01 systemd[1]: Started php8.3-fpm.service - The PHP 8.3 FastCGI Process Manager.
