@@ -31,6 +31,12 @@ use App\Http\Controllers\paymentController;
 use App\Http\Controllers\SubscriptionController;
 use App\Http\Controllers\DelaydogController;
 use App\Http\Controllers\ConversationController;
+use App\Http\Controllers\GoogleAuthController;
+
+    // Google OAuth (public — initiates and completes the OAuth dance)
+    Route::get('/google/login',    [GoogleAuthController::class, 'redirectToGoogle']);
+    Route::get('/google/callback', [GoogleAuthController::class, 'handleGoogleCallback']);
+
     Route::post('/register', [AuthController::class, 'register'])->name('register');
     Route::post('/login', [AuthController::class, 'login'])->name('login');
     Route::get('/clients', [AuthController::class, 'index'])->name('index');
